@@ -1,0 +1,19 @@
+# mycli 配置文件示例
+# 将此文件复制到 $HOME/.mycli.yaml 或项目目录下的 .mycli.yaml 即可生效
+
+# 并行处理的 worker 数量，0 表示自动取 CPU 核心数
+workers: 0
+
+# 图片处理默认参数
+image:
+  compress:
+    quality: 85       # 默认压缩质量 1-100
+    max_width: 0      # 默认最大宽度，0 表示不限
+    max_height: 0     # 默认最大高度，0 表示不限
+  convert:
+    format: jpeg      # 默认目标格式
+
+# 文本转换默认参数
+text:
+  convert:
+    format: yaml      # 默认目标格式
